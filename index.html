@@ -51,6 +51,8 @@ h2{font-size:1.8rem;margin:0 0 16px;letter-spacing:-.01em}
 .day input{margin-top:6px;width:18px;height:18px;accent-color:var(--accent)}
 .day input:checked+div{opacity:.55;text-decoration:line-through}
 .tag{display:inline-block;font-size:.75rem;padding:1px 8px;border-radius:99px;background:var(--line);color:var(--muted);margin-inline-start:6px}
+.actual{display:block;margin-top:6px;font-size:.85rem;line-height:1.55;color:var(--ink);background:#eef5f1;border-inline-start:3px solid var(--accent);padding:6px 10px;border-radius:6px}
+.ledger td:first-child{font-weight:600}
 table{width:100%;border-collapse:collapse}
 th,td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--line)}
 th{color:var(--muted);font-weight:600;font-size:.9rem}
@@ -173,11 +175,11 @@ footer{border-top:1px solid var(--line);padding:24px 16px;color:var(--muted);fon
 <p>Kobi's updated quote from 29.10 includes the change Roee approved on 24.10: three nights in Ninh Binh instead of one night in Phu Quoc. The 23.11 transfer is on an included domestic flight, planned departure 11:55. No interim night in Hanoi, and no hotel split between the north and south of the island.</p>
 
 <h2>Good to know before planning</h2>
-<div class="notice"><h3>Cruise change: Victorious instead of Doris</h3>The Doris sailing is not departing; the supplier upgraded the cruise to Victorious (update from 6.11). Room and transfer details to confirm with the supplier.</div>
-<div class="notice"><h3>Activities on the island and in Ninh Binh: ideas, not part of the package</h3>
-The suggested activities on 24–29.11 and the rice workshop on 22.11 are independent and not included. Tickets and transport need a separate budget. <a href="#budget">To the extras calculator →</a></div>
-<div class="notice"><h3>Price and booking: there's a price, details to close</h3>
-$4,757 in cash to the agency in Vietnam. Baggage allowance on the domestic flights was not specified, and the independent Hanoi Pearl booking vs. package inclusion needs aligning. <a href="#open">To the open questions →</a></div>
+<div class="notice"><h3>The cruise: Victorious instead of Doris — done 19–20.11</h3>The Doris sailing did not depart and the supplier upgraded to Victorious (update from 6.11). The cruise ran as planned with an 08:00 hotel pickup.</div>
+<div class="notice"><h3>Activities outside the package: what was actually bought</h3>
+Activities on the island and in Ninh Binh were independent and not included. Actually bought: a Klook combo (Safari + Teddy Bear Museum + VinWonders), the Hanoi water-puppet show and the Hon Thom cable car. The rice-mosaic workshop was not booked. <a href="#budget">To the spending table →</a></div>
+<div class="notice"><h3>Price and booking: paid in full</h3>
+Kobi's package ($4,757 in cash) was paid in full on 27.11. Still to close: the exact amount ($4,757 or $4,756) and the independent Hanoi Pearl booking vs. package inclusion. <a href="#open">To the open questions →</a></div>
 </section>
 
 <section id="map">
@@ -237,7 +239,7 @@ $4,757 in cash to the agency in Vietnam. Baggage allowance on the domestic fligh
 <section id="days">
 <div class="eyebrow">02 / DAYS</div>
 <h2>Day by day</h2>
-<p class="lead">Check off what's already set or verified. Checkmarks are saved in your browser only.</p>
+<p class="lead">Planned vs. actual, updated 29.11. Under each day: what was planned, what actually happened, and what is known about money. Checkmarks are saved in your browser only.</p>
 <div class="card" id="dayList"></div>
 </section>
 
@@ -257,9 +259,27 @@ $4,757 in cash to the agency in Vietnam. Baggage allowance on the domestic fligh
 
 <section id="budget">
 <div class="eyebrow">04 / BUDGET</div>
-<h2>Budget and extras calculator</h2>
+<h2>Budget: actual payments and extras calculator</h2>
 <div class="card">
-<p>Kobi's package: <b>$4,757</b> for the family, cash to the agency in Vietnam. Includes domestic flights, lodging and the cruise.</p>
+<h3 style="margin-top:0">Actual spending, up to 29.11</h3>
+<table class="ledger">
+<tr><th>Item</th><th>Amount</th><th>Status</th></tr>
+<tr><td>Kobi's package: domestic flights, lodging, cruise and transfers</td><td>$4,757 (quoted; $4,756 by per-person math)</td><td>Paid in full 27.11 ✓ exact amount to confirm with Kobi</td></tr>
+<tr><td>International flights, Arkia, TLV–Hanoi round trip</td><td>Not recorded</td><td>Paid in advance, before the trip ✓</td></tr>
+<tr><td>Vietnam e-visas ×4 (official site)</td><td>2,663,612 ₫ (about $102)</td><td>Paid 28.10 ✓</td></tr>
+<tr><td>PassportCard travel insurance, 4 travellers, 17 days</td><td>Quote 1,549.92 ₪; final not recorded</td><td>Bought 15.11 ✓</td></tr>
+<tr><td>Roee's eSIM (Airalo): 10GB on 17.11 and 5GB on 24.11</td><td>$17 + $10 = $27</td><td>Paid ✓ (Dina's eSIM not recorded here)</td></tr>
+<tr><td>Klook 2-day combo: Safari + Teddy Bear Museum + VinWonders (2 adults + 2 kids)</td><td>List price 26.11: $249.40</td><td>Used 25–26.11 ✓ payment confirmation not recorded</td></tr>
+<tr><td>Water-puppet show, Hanoi (18.11)</td><td>Not recorded</td><td>Done ✓</td></tr>
+<tr><td>Hon Thom cable car / Sun World (28.11)</td><td>Not recorded</td><td>Done ✓</td></tr>
+<tr><td>Food, markets, Grab, barber, massage and shopping</td><td>Not recorded by amount</td><td>Paid along the way, mostly in cash</td></tr>
+</table>
+<p style="color:var(--muted);font-size:.9rem">"Recorded" = an amount in writing (quote, receipt or message). Unrecorded amounts are not shown as zero and not estimated.</p>
+<p>Cash brought from home: $500 plus 14,000 ₪ converted to dollars (about $4,800 together, rough estimate) — this is funding, not an expense, and most of it paid for the package. Cash ran out near the end of the trip; an ATM withdrawal attempt failed and is not yet resolved (29.11).</p>
+<p style="color:var(--muted);font-size:.9rem">A full trip total can't be computed yet: the international flight price and daily spending are missing.</p>
+</div>
+<div class="card">
+<p>Kobi's package: <b>$4,757</b> for the family — paid in full 27.11. Includes domestic flights, lodging and the cruise.</p>
 <p>Extras not in the package (fill in prices in dollars; rows are saved in the browser):</p>
 <table id="extras">
 <tr><th>Item</th><th>$</th></tr>
@@ -323,11 +343,12 @@ Trick: drop 3 zeros and divide by 8. 100.000₫ ≈ 100 ÷ 8 ≈ <b>₪12.5</b>.
 <div class="card"><ul class="check" id="prepList"></ul></div>
 <h3 id="open">Questions to close</h3>
 <div class="card"><ul class="q">
-<li>Baggage on the domestic flights: what's allowed and what does it cost?</li>
-<li>Hanoi Pearl: independent booking or package inclusion?</li>
-<li>The Ninh Binh lodging (Coco Island Villa &amp; Hotel): is it included in the price?</li>
-<li>Which activities in Phu Quoc and Ninh Binh we actually want, and what they cost?</li>
-<li>When and how to pay the cash to the agency.</li>
+<li>Transfers on 30.11: Lahana to Phu Quoc airport, and Hanoi airport to the hotel — not yet confirmed with Kobi (asked 28.11, no answer).</li>
+<li>Last-night hotel name in Hanoi: Sunline or Sunlight — not confirmed in writing.</li>
+<li>Final amount paid to Kobi: $4,757 per the quote or $4,756 by the per-person math.</li>
+<li>Hanoi Pearl: Roee's independent booking vs. package inclusion — was anything paid twice?</li>
+<li>Baggage on the domestic flights (Sun PhuQuoc Airways): not stated on the tickets.</li>
+<li>Tonight (29.11): Shakti market and the Airwaves fire show — planning only, not booked.</li>
 </ul></div>
 </section>
 
@@ -408,16 +429,21 @@ Trick: drop 3 zeros and divide by 8. 100.000₫ ≈ 100 ÷ 8 ≈ <b>₪12.5</b>.
 <script>
 const BASE = 4757;
 const DAYS = [
- ["17.11","Landing in Hanoi, free time","Hanoi"],
- ["18.11","Hanoi, free time","Hanoi"],
- ["19.11","Ha Long Bay, boarding the Victorious cruise","Cruise"],
- ["20.11","Cruise ends, transfer to Ninh Binh","Ninh Binh"],
- ["21.11","Ninh Binh: bikes, Tam Coc","Ninh Binh"],
- ["22.11","Ninh Binh: Mua, rice workshop (independent, not included)","Ninh Binh"],
- ["23.11","Domestic flight to Phu Quoc, planned departure 11:55. Lahana","Phu Quoc"],
- ["24–29.11","Phu Quoc: one base at Lahana. Activities are independent ideas, not included","Phu Quoc"],
- ["30.11","Back to Hanoi, Sunline","Hanoi"],
- ["1.12","Flight home","Flight"]
+ ["17.11","Landing in Hanoi, free time","Hanoi","✅ Done: landed, checked in at Hanoi Pearl, met the local guide, installed the eSIM ($17)."],
+ ["18.11","Hanoi, free time","Hanoi","✅ Done: Hoan Kiem lake and Ngoc Son temple, Train Street, Banh Mi 25, King Roti, and the water-puppet show in the evening (bought, amount not recorded)."],
+ ["19.11","Ha Long Bay, boarding the cruise","Cruise","✅ Done: 08:00 hotel pickup, sailed on Victorious (upgraded from Doris)."],
+ ["20.11","Cruise ends, transfer to Ninh Binh","Ninh Binh","✅ Done: disembarked at Tuan Chau, drove to Ninh Binh, checked in at Coco Island Villa."],
+ ["21.11","Ninh Binh: bikes, Tam Coc","Ninh Binh","✅ Done: Chua Nhat Tru pagoda, Tam Coc rowing-boat trip, Hang Mua viewpoint, and Hoa Lu Old Town in the evening."],
+ ["22.11","Ninh Binh: Mua, rice workshop (independent, not included)","Ninh Binh","✅ Done differently: Duck Coffee and the Tam Coc rice museum; the mosaic workshop was not booked. Domestic flight tickets arrived with a 15:25 departure, not 11:55."],
+ ["23.11","Domestic flight to Phu Quoc, Lahana","Phu Quoc","✅ Done: 11:00 pickup, 9G1233 departed 15:35, landed in Phu Quoc and checked in at Lahana in the evening."],
+ ["24.11","Phu Quoc: independent activity","Phu Quoc","✅ Done: quiet day around Lahana, local restaurants, another eSIM package ($10)."],
+ ["25.11","Phu Quoc: independent activity","Phu Quoc","✅ Done: Vinpearl Safari and the Teddy Bear Museum at Grand World, on a Klook combo ticket."],
+ ["26.11","Phu Quoc: independent activity","Phu Quoc","✅ Done: VinWonders day with a tram pass, including the ONCE show at 18:45."],
+ ["27.11","Phu Quoc: independent activity","Phu Quoc","✅ Done: haircut and ear cleaning at Tóc Nam in Duong Dong. Kobi's package was paid in full."],
+ ["28.11","Phu Quoc: independent activity","Phu Quoc","✅ Done: Hon Thom cable car (Sun World) in the south of the island (amount not recorded)."],
+ ["29.11","Phu Quoc: independent activity","Phu Quoc","⏳ Today, last day on the island: Shakti fashion market and the Airwaves fire show at 19:00 proposed — planning only, no tickets bought."],
+ ["30.11","Back to Hanoi, last night","Hanoi","🕐 Planned: 11:55 flight, night at a hotel (Sunline/Sunlight, name not confirmed in writing). Transfers not yet confirmed with Kobi."],
+ ["1.12","Flight home","Flight","🕐 Planned: airport transfer 16:00 (per the guide, verbal), IZ596 at 19:50, landing in Israel on 2.12 around 03:00."]
 ];
 const PREP = [
  "Valid passports for the whole family (check validity beyond the return date)",
@@ -443,9 +469,9 @@ function checklist(container, items, key, mk){
   });
 }
 const dl = document.getElementById('dayList');
-checklist(dl, DAYS, 'vn_days', (d)=>{
+checklist(dl, DAYS, 'vn_days2', (d)=>{
   const row = document.createElement('div'); row.className='day';
-  row.innerHTML = '<div class="d">'+d[0]+'</div><label><input type="checkbox"><div>'+d[1]+'<span class="tag">'+d[2]+'</span></div></label>';
+  row.innerHTML = '<div class="d">'+d[0]+'</div><label><input type="checkbox"><div>'+d[1]+'<span class="tag">'+d[2]+'</span><span class="actual">'+d[3]+'</span></div></label>';
   return row;
 });
 checklist(document.getElementById('prepList'), PREP, 'vn_prep', (t)=>{
@@ -750,7 +776,7 @@ function addRow(n='',v=''){
   tr.addEventListener('input',recalc); tbl.appendChild(tr);
 }
 const saved = LS('vn_extras');
-if(saved && saved.length) saved.forEach(r=>addRow(r[0],r[1])); else { addRow('Rice workshop (22.11)'); addRow('Phu Quoc activity tickets'); addRow('Local transport'); }
+if(saved && saved.length) saved.forEach(r=>addRow(r[0],r[1])); else { addRow('Airwaves fire show tonight (29.11)'); addRow('Transfers Monday 30.11'); addRow('Shopping in Hanoi (30.11)'); }
 document.getElementById('addRow').onclick=()=>addRow();
 recalc();
 
@@ -827,3 +853,4 @@ document.getElementById('chgNew').onclick=newChg; newChg();
 </script>
 </body>
  </html>
+
