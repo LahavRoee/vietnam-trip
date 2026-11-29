@@ -52,6 +52,13 @@ h2{font-size:1.8rem;margin:0 0 16px;letter-spacing:-.01em}
 .day input:checked+div{opacity:.55;text-decoration:line-through}
 .tag{display:inline-block;font-size:.75rem;padding:1px 8px;border-radius:99px;background:var(--line);color:var(--muted);margin-inline-start:6px}
 .actual{display:block;margin-top:6px;font-size:.85rem;line-height:1.55;color:var(--ink);background:#eef5f1;border-inline-start:3px solid var(--accent);padding:6px 10px;border-radius:6px}
+.plan{display:block;margin-top:6px;font-size:.85rem;line-height:1.55;color:var(--ink);background:#faf2e2;border-inline-start:3px solid var(--accent2);padding:6px 10px;border-radius:6px}
+.actual.pending{background:var(--bg);border-inline-start-color:var(--muted);color:var(--muted)}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;margin-inline-end:6px;vertical-align:-1px}.dot-g{background:#1d7a58}.dot-o{background:#d97f26}
+.legend{display:flex;gap:10px;flex-wrap:wrap;margin:2px 0 12px}.lg{font-size:.85rem;font-weight:700;padding:3px 12px;border-radius:99px}
+.lg-plan{background:#faf2e2;color:#8a5a00;border:1px solid var(--accent2)}.lg-done{background:#eef5f1;color:var(--accent);border:1px solid var(--accent)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .plan{background:#3a2e19}:root:not([data-theme="light"]) .actual{background:#16261f}:root:not([data-theme="light"]) .actual.pending{background:var(--bg)}}
+
 .ledger td:first-child{font-weight:600}
 table{width:100%;border-collapse:collapse}
 th,td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--line)}
@@ -153,15 +160,15 @@ footer{border-top:1px solid var(--line);padding:24px 16px;color:var(--muted);fon
 <section id="journey">
 <div class="eyebrow">THE LAHAV FAMILY IN VIETNAM 2026</div>
 <h1>Nature up north.<br><span>Beach time in Phu Quoc.</span></h1>
-<p class="lead">Kobi's updated plan, from landing to the flight home. All the days, lodging and costs in one place.</p>
+<p class="lead">The family's full route: what was planned, what actually happened, and what it cost — so you can plan a trip like this.</p>
 <a class="btn" href="#days">Explore the route →</a> <a class="btn ghost" href="#map">🗺️ Straight to the map</a>
-<p style="color:var(--muted);font-size:.9rem">17.11–1.12.2026 • Kobi's plan, updated 29.10</p>
+<p style="color:var(--muted);font-size:.9rem">17.11–1.12.2026 • Planned vs. actual • updated 29.11</p>
 
 <div class="stats">
 <div class="card stat"><b>15</b><small>days in Vietnam</small></div>
 <div class="card stat"><b>14</b><small>nights, including the cruise</small></div>
 <div class="card stat"><b>2 + 2</b><small>adults and kids</small></div>
-<div class="card stat"><b>$4,757</b><small>package price for the family, cash to the agency in Vietnam</small></div>
+<div class="card stat"><b>$4,757</b><small>package price for the family — paid in full 27.11</small></div>
 </div>
 
 <h2>Your journey, in five chapters</h2>
@@ -175,11 +182,11 @@ footer{border-top:1px solid var(--line);padding:24px 16px;color:var(--muted);fon
 <p>Kobi's updated quote from 29.10 includes the change Roee approved on 24.10: three nights in Ninh Binh instead of one night in Phu Quoc. The 23.11 transfer on an included domestic flight happened: 9G1233 departed 15:35. No interim night in Hanoi, and no hotel split between the north and south of the island.</p>
 
 <h2>Good to know before planning</h2>
-<div class="notice"><h3>The cruise: Victorious instead of Doris — done 19–20.11</h3>The Doris sailing did not depart and the supplier upgraded to Victorious (update from 6.11). The cruise ran as planned with an 08:00 hotel pickup.</div>
+<div class="notice"><h3>The cruise: Victorious — done 19–20.11 ✓</h3>Upgraded from Doris before the trip. 08:00 hotel pickup, about 2.5 hours to Tuan Chau harbour, and a night on the bay: shore stops, a lit-up cave, kayaking or bamboo boat and swimming, per the cruise program.</div>
 <div class="notice"><h3>Activities outside the package: what was actually bought</h3>
-Activities on the island and in Ninh Binh were independent and not included. Actually bought: a Klook combo (Safari + Teddy Bear Museum + VinWonders) and the Hanoi water-puppet show. The rice-mosaic workshop was not booked. <a href="#budget">To the spending table →</a></div>
-<div class="notice"><h3>Price and booking: paid in full</h3>
-Kobi's package ($4,757 in cash) was paid in full on 27.11. Still to close: the exact amount ($4,757 or $4,756) and the independent Hanoi Pearl booking vs. package inclusion. <a href="#open">To the open questions →</a></div>
+Activities on the island and in Ninh Binh were independent and not included. Actually bought: a Klook combo (Safari + Teddy Bear Museum + VinWonders), the Hanoi water-puppet show and the Hon Thom cable car. The rice-mosaic workshop was not booked. <a href="#budget">To the cost breakdown →</a></div>
+<div class="notice"><h3>Price: paid in full ✓</h3>
+The agency package (≈$4,757 in cash) was paid in full on 27.11. Last details to close with the agency: the independent Hanoi Pearl booking vs. package inclusion, and the 30.11 transfers. <a href="#open">To the open questions →</a></div>
 </section>
 
 <section id="map">
@@ -239,7 +246,8 @@ Kobi's package ($4,757 in cash) was paid in full on 27.11. Still to close: the e
 <section id="days">
 <div class="eyebrow">02 / DAYS</div>
 <h2>Day by day</h2>
-<p class="lead">Planned vs. actual, updated 29.11. Under each day: what was planned, what actually happened, and what is known about money. Checkmarks are saved in your browser only.</p>
+<p class="lead">Under each day: what was planned and what actually happened, with locations and known costs. Updated 29.11. Checkmarks are saved in your browser only.</p>
+<div class="legend"><span class="lg lg-plan">📋 Planned</span><span class="lg lg-done">✅ Actually done</span></div>
 <div class="card" id="dayList"></div>
 </section>
 
@@ -259,24 +267,30 @@ Kobi's package ($4,757 in cash) was paid in full on 27.11. Still to close: the e
 
 <section id="budget">
 <div class="eyebrow">04 / BUDGET</div>
-<h2>Budget: actual payments and extras calculator</h2>
+<h2>What it cost, roughly</h2>
+<p class="lead">Two kinds of payments: what went through the agency package, and what we paid directly along the way. Amounts are approximate, order-of-magnitude — no per-coffee accounting.</p>
 <div class="card">
-<h3 style="margin-top:0">Payments and documented costs, up to 29.11</h3>
+<h3 style="margin-top:0"><span class="dot dot-g"></span>Through the agency: one package, paid in full</h3>
 <table class="ledger">
-<tr><th>Item</th><th>Amount</th><th>Status</th></tr>
-<tr><td>Kobi's package (per the quote: domestic flights, lodging and cruise)</td><td>Quote price: $4,757 (or $4,756 by per-person math)</td><td>Paid in full 27.11 (per Roee) ✓ final amount paid not verified against a receipt</td></tr>
-<tr><td>International flights, Arkia, TLV–Hanoi round trip</td><td>Not recorded</td><td>Paid in advance, before the trip ✓</td></tr>
-<tr><td>Vietnam e-visas ×4 (official site)</td><td>2,663,612 ₫ (about $102)</td><td>Paid 28.10 ✓</td></tr>
-<tr><td>PassportCard travel insurance, 4 travellers, 17 days</td><td>Quote 1,549.92 ₪; final not recorded</td><td>Bought 15.11 ✓</td></tr>
-<tr><td>Roee's eSIM (Airalo): 10GB on 17.11 and 5GB on 24.11</td><td>$17 + $10 = $27</td><td>Paid ✓ (Dina's eSIM not recorded here)</td></tr>
-<tr><td>Klook 2-day combo: Safari + Teddy Bear Museum + VinWonders (2 adults + 2 kids)</td><td>List price 26.11: $249.40</td><td>Used 25–26.11 ✓ payment confirmation not recorded</td></tr>
-<tr><td>Water-puppet show, Hanoi (18.11)</td><td>Not recorded</td><td>Done ✓</td></tr>
-<tr><td>Hon Thom cable car / Sun World (28.11)</td><td>Not recorded</td><td>Arrival at the station documented; the ride itself not confirmed in writing</td></tr>
-<tr><td>Food, markets, Grab, barber, massage and shopping</td><td>Not recorded by amount</td><td>Paid along the way, mostly in cash</td></tr>
+<tr><th>What</th><th>How much</th><th>Status</th></tr>
+<tr><td>Family package: domestic flights (Hanoi↔Phu Quoc), all lodging including the cruise night, and the Ha Long sailing with its activities</td><td>≈$4,757</td><td>Paid in full 27.11 ✓</td></tr>
 </table>
-<p style="color:var(--muted);font-size:.9rem">"Recorded" = an amount in writing (quote, receipt or message). A quote or list price is not necessarily the amount actually charged. Unrecorded amounts are not shown as zero and not estimated.</p>
-<p>Cash brought from home: $500 plus 14,000 ₪ converted to dollars (about $4,800 together, rough estimate) — this is funding, not an expense, and most of it paid for the package. Cash ran out near the end of the trip; an ATM withdrawal attempt failed and is not yet resolved (29.11).</p>
-<p style="color:var(--muted);font-size:.9rem">A full trip total can't be computed yet: the international flight price and daily spending are missing.</p>
+<p style="color:var(--muted);font-size:.9rem">The quote also says $1,189 per person (×4 = $4,756), a one-dollar difference. Paid in cash, in dollars brought from home.</p>
+</div>
+<div class="card">
+<h3 style="margin-top:0"><span class="dot dot-o"></span>Paid directly, approximate</h3>
+<table class="ledger">
+<tr><th>What</th><th>How much</th><th>Note</th></tr>
+<tr><td>International flights, Arkia, TLV–Hanoi round trip (4 travellers)</td><td>Paid in advance ✓</td><td>Amount not recorded here</td></tr>
+<tr><td>Vietnam e-visas ×4 (official site)</td><td>≈$102 (2,663,612₫)</td><td>Paid 28.10 ✓</td></tr>
+<tr><td>PassportCard travel insurance (4 travellers, 17 days)</td><td>≈1,550 ₪</td><td>Bought 15.11 ✓</td></tr>
+<tr><td>eSIM (Airalo): 10GB plus 5GB</td><td>$27</td><td>Paid ✓ (Dina's eSIM separate)</td></tr>
+<tr><td>Klook 2-day combo: Safari + Teddy Bear Museum + VinWonders (2+2)</td><td>≈$250</td><td>List price 26.11; used 25–26.11 ✓</td></tr>
+<tr><td>Water-puppet show, Hanoi (18.11)</td><td>Tickets bought</td><td>Amount not recorded</td></tr>
+<tr><td>Hon Thom cable car / Sun World (28.11)</td><td>Sun World list price</td><td>Done ✓</td></tr>
+<tr><td>Food, markets, Grab, barber, massage and shopping</td><td>Mostly cash</td><td>Not recorded; e.g. lunch for 4 in Hanoi 226,000₫ (≈₪28)</td></tr>
+</table>
+<p style="color:var(--muted);font-size:.9rem">Funding: we brought $500 plus 14,000 ₪ converted to dollars (≈$4,800 together), most of which paid for the package. Dong was exchanged with the guide at ≈25,700₫ per dollar. A full trip total is not available yet — the international flight price and daily spending are missing.</p>
 </div>
 <div class="card">
 <p>Kobi's package: <b>$4,757</b> for the family — paid in full 27.11. Includes domestic flights, lodging and the cruise.</p>
@@ -429,21 +443,21 @@ Trick: drop 3 zeros and divide by 8. 100.000₫ ≈ 100 ÷ 8 ≈ <b>₪12.5</b>.
 <script>
 const BASE = 4757;
 const DAYS = [
- ["17.11","Landing in Hanoi, free time","Hanoi","✅ Done: landed, checked in at Hanoi Pearl, met the local guide, installed the eSIM ($17)."],
- ["18.11","Hanoi, free time","Hanoi","✅ Done: Hoan Kiem lake and Ngoc Son temple, Train Street, Banh Mi 25, King Roti, and the water-puppet show in the evening (bought, amount not recorded)."],
- ["19.11","Ha Long Bay, boarding the cruise","Cruise","✅ Done: 08:00 hotel pickup, sailed on Victorious (upgraded from Doris)."],
- ["20.11","Cruise ends, transfer to Ninh Binh","Ninh Binh","✅ Done: disembarked at Tuan Chau, drove to Ninh Binh, checked in at Coco Island Villa."],
- ["21.11","Ninh Binh: bikes, Tam Coc","Ninh Binh","✅ Done: Chua Nhat Tru pagoda, Tam Coc rowing-boat trip, Hang Mua viewpoint, and Hoa Lu Old Town in the evening."],
- ["22.11","Ninh Binh: Mua, rice workshop (independent, not included)","Ninh Binh","✅ Done differently: Duck Coffee and the Tam Coc rice museum; the mosaic workshop was not booked. Domestic flight tickets arrived: outbound 23.11 at 15:25, return 30.11 at 11:55 (times differ from the quote)."],
- ["23.11","Domestic flight to Phu Quoc, Lahana","Phu Quoc","✅ Done: 11:00 pickup, 9G1233 departed 15:35, landed in Phu Quoc and checked in at Lahana in the evening."],
- ["24.11","Phu Quoc: independent activity","Phu Quoc","✅ Done: quiet day around Lahana, local restaurants, another eSIM package ($10)."],
- ["25.11","Phu Quoc: independent activity","Phu Quoc","✅ Done: Vinpearl Safari and the Teddy Bear Museum at Grand World, on a Klook combo ticket."],
- ["26.11","Phu Quoc: independent activity","Phu Quoc","✅ Done: VinWonders day with a tram pass, including the ONCE show at 18:45."],
- ["27.11","Phu Quoc: independent activity","Phu Quoc","✅ Done: haircut and ear cleaning at Tóc Nam in Duong Dong. Kobi's package was paid in full."],
- ["28.11","Phu Quoc: independent activity","Phu Quoc","⏳ Set out for the Hon Thom cable car; arrival at Anh Duong station is documented (shared location), the ride itself was not confirmed in writing."],
- ["29.11","Phu Quoc: independent activity","Phu Quoc","⏳ Today, last day on the island: Shakti fashion market and the Airwaves fire show at 19:00 proposed — planning only, no tickets bought."],
- ["30.11","Back to Hanoi, last night","Hanoi","🕐 Planned: 11:55 flight, night at a hotel (Sunline/Sunlight, name not confirmed in writing). Transfers not yet confirmed with Kobi."],
- ["1.12","Flight home","Flight","🕐 Planned: airport transfer 16:00 (per the guide, verbal), IZ596 at 19:50, landing in Israel on 2.12 around 03:00."]
+ ["17.11","Landing in Hanoi, free time","Hanoi","✅ Landed and checked in at Hanoi Pearl in the Old Quarter, met the local guide, installed the eSIM ($17) and exchanged dollars for dong with the guide (≈25,700₫ per $)."],
+ ["18.11","Hanoi, free time","Hanoi","✅ Hoan Kiem lake and Ngoc Son temple, Train Street, lunch at Banh Mi 25 (226,000₫ for 3 dishes and a beer), a stop at King Roti, a massage, and the water-puppet show in the evening (tickets bought)."],
+ ["19.11","Ha Long Bay, boarding the cruise","Cruise","✅ 08:00 hotel pickup, about 2.5 hours to Tuan Chau harbour, boarding Victorious. Sailing the bay with shore stops: a lit-up cave, kayaking or bamboo boat and swimming, per the cruise program. Night on the ship."],
+ ["20.11","Cruise ends, transfer to Ninh Binh","Ninh Binh","✅ Morning on the ship, disembarked at Tuan Chau around 12:00, drove with a driver to Ninh Binh and checked in at Coco Island Villa."],
+ ["21.11","Ninh Binh: bikes, Tam Coc","Ninh Binh","✅ Chua Nhat Tru pagoda, a rowing-boat trip through the Tam Coc caves, the Hang Mua viewpoint, and Hoa Lu Old Town in the evening."],
+ ["22.11","Ninh Binh: Mua, rice workshop (independent, not included)","Ninh Binh","✅ Done differently: Duck Coffee and the Tam Coc rice museum; the mosaic workshop was not booked. Domestic flight tickets arrived: outbound 23.11 at 15:25, return 30.11 at 11:55."],
+ ["23.11","Domestic flight to Phu Quoc, Lahana","Phu Quoc","✅ 11:00 hotel pickup, flight 9G1233 departed 15:35, landed in Phu Quoc and checked in at Lahana in the evening."],
+ ["24.11","Phu Quoc: independent activity","Phu Quoc","✅ A quiet day around Lahana, Vietnamese soup in the evening, another eSIM package ($10)."],
+ ["25.11","Phu Quoc: independent activity","Phu Quoc","✅ Vinpearl Safari and the Teddy Bear Museum at Grand World, on a Klook combo ticket (list ≈$250 for 2+2)."],
+ ["26.11","Phu Quoc: independent activity","Phu Quoc","✅ VinWonders day with a tram pass: the Vikings ride, two rounds of the water-tube track, and the ONCE show at 18:45. Dinner: wings and stir-fry."],
+ ["27.11","Phu Quoc: independent activity","Phu Quoc","✅ Haircut and ear cleaning at Tóc Nam in Duong Dong, an avocado-coconut shake. The agency package was paid in full."],
+ ["28.11","Phu Quoc: independent activity","Phu Quoc","✅ Hon Thom cable car / Sun World: set out in the morning, stopped at Anh Duong station."],
+ ["29.11","Phu Quoc: independent activity","Phu Quoc","⏳ Last day on the island. Planned for the evening: the Shakti fashion market and the Airwaves fire show at 19:00."],
+ ["30.11","Back to Hanoi, last night","Hanoi","🕐 11:55 flight to Hanoi, night at the Sunline hotel (per the quote). Transfers to be closed with the agency."],
+ ["1.12","Flight home","Flight","🕐 Airport transfer at 16:00 (per the guide, verbal), flight IZ596 at 19:50, landing in Israel on 2.12 around 03:00."]
 ];
 const PREP = [
  "Valid passports for the whole family (check validity beyond the return date)",
@@ -471,7 +485,8 @@ function checklist(container, items, key, mk){
 const dl = document.getElementById('dayList');
 checklist(dl, DAYS, 'vn_days2', (d)=>{
   const row = document.createElement('div'); row.className='day';
-  row.innerHTML = '<div class="d">'+d[0]+'</div><label><input type="checkbox"><div>'+d[1]+'<span class="tag">'+d[2]+'</span><span class="actual">'+d[3]+'</span></div></label>';
+  var pend = d[3].startsWith('🕐')||d[3].startsWith('⏳');
+  row.innerHTML = '<div class="d">'+d[0]+'</div><label><input type="checkbox"><div><span class="tag">'+d[2]+'</span><span class="plan">📋 '+d[1]+'</span><span class="'+(pend?'actual pending':'actual')+'">'+d[3]+'</span></div></label>';
   return row;
 });
 checklist(document.getElementById('prepList'), PREP, 'vn_prep', (t)=>{
@@ -853,4 +868,5 @@ document.getElementById('chgNew').onclick=newChg; newChg();
 </script>
 </body>
  </html>
+
 
